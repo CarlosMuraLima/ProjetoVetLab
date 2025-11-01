@@ -23,9 +23,7 @@ public abstract class AbsPessoaFisica extends AbsIdentificador {
         this.email = email;
     }
 
-    public AbsPessoaFisica(){
-        super();
-    }
+    public AbsPessoaFisica(){}
 
     public AbsPessoaFisica(int codigo, String nome, String cpf, String email){
         super(codigo);
